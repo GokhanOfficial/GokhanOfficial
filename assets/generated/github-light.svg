@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
 <title id="title">GokhanOfficial on GitHub</title>
-<desc id="desc">225 contributions in the last 26 weeks. Languages by code bytes: Dart 28%, Go 27%, TypeScript 25%, Other 11%, Rust 6%, JavaScript 5%</desc>
+<desc id="desc">228 contributions in the last 26 weeks. Languages by code bytes: Dart 28%, Go 27%, TypeScript 25%, Other 11%, Rust 6%, JavaScript 5%</desc>
 <rect width="1200" height="330" rx="22" fill="#ffffff"/>
 <rect x="0.75" y="0.75" width="1198.5" height="328.5" rx="21.25" fill="none" stroke="#e4e0d6" stroke-width="1.5"/>
 <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
 <text x="40" y="54" font-size="16" font-weight="700" fill="#5f6779" letter-spacing="1.6">CONTRIBUTIONS · LAST 26 WEEKS</text>
-<text x="38" y="112" font-size="50" font-weight="750" fill="#1c2333" letter-spacing="-1.5">225</text>
+<text x="38" y="112" font-size="50" font-weight="750" fill="#1c2333" letter-spacing="-1.5">228</text>
 <path d="M40 262.5H680" stroke="#e4e0d6" stroke-width="1"/>
 <path d="M40.0 262.0V260.6Q40.0 256.6 44.0 256.6H54.8Q58.8 256.6 58.8 260.6V262.0Z" fill="#2f62d0"/>
 <path d="M64.8 262.0V252.4Q64.8 248.4 68.8 248.4H79.7Q83.7 248.4 83.7 252.4V262.0Z" fill="#2f62d0"/>
@@ -38,7 +38,7 @@
 <rect x="586.6" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
 <path d="M611.5 262.0V237.4Q611.5 233.4 615.5 233.4H626.3Q630.3 233.4 630.3 237.4V262.0Z" fill="#2f62d0"/>
 <path d="M636.3 262.0V225.1Q636.3 221.1 640.3 221.1H651.2Q655.2 221.1 655.2 225.1V262.0Z" fill="#2f62d0"/>
-<path d="M661.2 262.0V202.0Q661.2 198.0 665.2 198.0H676.0Q680.0 198.0 680.0 202.0V262.0Z" fill="#2f62d0"/>
+<path d="M661.2 262.0V197.9Q661.2 193.9 665.2 193.9H676.0Q680.0 193.9 680.0 197.9V262.0Z" fill="#2f62d0"/>
 <path d="M732 36V300" stroke="#e4e0d6" stroke-width="1"/>
 <text x="768" y="54" font-size="16" font-weight="700" fill="#5f6779" letter-spacing="1.6">LANGUAGES · OWNED PUBLIC REPOS</text>
 <rect x="768.0" y="85.2" width="103.1" height="17" rx="3" fill="#257de0"/>

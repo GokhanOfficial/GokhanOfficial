@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="664" viewBox="0 0 640 664" role="img" aria-labelledby="title desc">
 <title id="title">GokhanOfficial on GitHub</title>
-<desc id="desc">225 contributions in the last 26 weeks. Languages by code bytes: Dart 28%, Go 27%, TypeScript 25%, Other 11%, Rust 6%, JavaScript 5%</desc>
+<desc id="desc">228 contributions in the last 26 weeks. Languages by code bytes: Dart 28%, Go 27%, TypeScript 25%, Other 11%, Rust 6%, JavaScript 5%</desc>
 <rect width="640" height="664" rx="22" fill="#1e2434"/>
 <rect x="0.75" y="0.75" width="638.5" height="662.5" rx="21.25" fill="none" stroke="#2b3245" stroke-width="1.5"/>
 <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
 <text x="32" y="56" font-size="19" font-weight="700" fill="#a3acbf" letter-spacing="1.6">CONTRIBUTIONS · LAST 26 WEEKS</text>
-<text x="30" y="122" font-size="58" font-weight="750" fill="#eef1f7" letter-spacing="-1.5">225</text>
+<text x="30" y="122" font-size="58" font-weight="750" fill="#eef1f7" letter-spacing="-1.5">228</text>
 <path d="M32 294.5H608" stroke="#2b3245" stroke-width="1"/>
 <path d="M32.0 294.0V291.6Q32.0 287.6 36.0 287.6H44.4Q48.4 287.6 48.4 291.6V294.0Z" fill="#6e9df2"/>
 <path d="M54.4 294.0V282.0Q54.4 278.0 58.4 278.0H66.8Q70.8 278.0 70.8 282.0V294.0Z" fill="#6e9df2"/>
@@ -38,7 +38,7 @@
 <rect x="524.5" y="292" width="16.4" height="2" rx="1" fill="#2b3245"/>
 <path d="M546.8 294.0V264.5Q546.8 260.5 550.8 260.5H559.2Q563.2 260.5 563.2 264.5V294.0Z" fill="#6e9df2"/>
 <path d="M569.2 294.0V250.1Q569.2 246.1 573.2 246.1H581.6Q585.6 246.1 585.6 250.1V294.0Z" fill="#6e9df2"/>
-<path d="M591.6 294.0V223.0Q591.6 219.0 595.6 219.0H604.0Q608.0 219.0 608.0 223.0V294.0Z" fill="#6e9df2"/>
+<path d="M591.6 294.0V218.2Q591.6 214.2 595.6 214.2H604.0Q608.0 214.2 608.0 218.2V294.0Z" fill="#6e9df2"/>
 <text x="32" y="380" font-size="19" font-weight="700" fill="#a3acbf" letter-spacing="1.6">LANGUAGES · OWNED PUBLIC REPOS</text>
 <rect x="32.0" y="417.7" width="152.7" height="20" rx="3" fill="#338ced"/>
 <rect x="186.7" y="417.7" width="31.4" height="20" rx="3" fill="#e76624"/>
