@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="250" viewBox="0 0 580 250" role="img" aria-labelledby="title desc">
+<title id="title">CaloriX</title>
+<desc id="desc">A meal photo recognised by AI and turned into calories and macros in a mobile app.</desc>
+<rect width="580" height="250" rx="18" fill="#ffffff"/>
+<rect x="0.75" y="0.75" width="578.5" height="248.5" rx="17.25" fill="none" stroke="#e4e0d6" stroke-width="1.5"/>
+<g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+<g transform="translate(46 44)">
+<rect width="170" height="150" rx="16" fill="#f3f1ea" stroke="#e4e0d6" stroke-width="1.5"/>
+<circle cx="85" cy="78" r="52" fill="#ffffff" stroke="#e4e0d6" stroke-width="2"/>
+<circle cx="85" cy="78" r="38" fill="none" stroke="#e4e0d6" stroke-width="1.2"/>
+<path d="M60 70Q66 52 84 56Q92 46 104 56Q116 60 110 76Q98 84 82 82Q62 84 60 70Z" fill="#0fb57c" fill-opacity="0.8"/>
+<circle cx="72" cy="96" r="11" fill="#2f62d0" fill-opacity="0.75"/>
+<path d="M92 92Q104 86 114 96Q108 108 94 104Z" fill="#33b6fb" fill-opacity="0.85"/>
+<path d="M18 38V24Q18 16 26 16H40M130 16H144Q152 16 152 24V38M152 112V126Q152 134 144 134H130M40 134H26Q18 134 18 126V112" fill="none" stroke="#2f62d0" stroke-width="2.6" stroke-linecap="round"/>
+<rect x="112" y="-12" width="48" height="24" rx="12" fill="#2f62d0"/>
+<text x="136" y="4.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">AI</text>
+</g>
+<text x="131" y="226" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9aa1b0" text-anchor="middle" letter-spacing="1">PHOTO → MACROS</text><path d="M232 120H272" stroke="#9aa1b0" stroke-width="1.6" stroke-dasharray="4 5"/>
+<path d="M266 113L274 120L266 127" fill="none" stroke="#9aa1b0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="296" y="26" width="132" height="210" rx="22" fill="#f3f1ea" stroke="#1c2333" stroke-width="2"/>
+<rect x="342" y="34" width="40" height="6" rx="3" fill="#e4e0d6"/>
+<circle cx="362" cy="96" r="38" fill="none" stroke="#e4e0d6" stroke-width="9"/>
+<path d="M362 58A38 38 0 1 1 327.6 112.2" fill="none" stroke="#2f62d0" stroke-width="9" stroke-linecap="round"/>
+<text x="362" y="99" font-size="17" font-weight="750" fill="#1c2333" text-anchor="middle">1,420</text>
+<text x="362" y="114" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#5f6779" text-anchor="middle">kcal</text>
+<text x="314" y="166" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#5f6779">P</text>
+<rect x="328" y="157" width="84" height="10" rx="5" fill="#e4e0d6"/>
+<rect x="328" y="157" width="60" height="10" rx="5" fill="#0fb57c"/>
+<text x="314" y="184" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#5f6779">C</text>
+<rect x="328" y="175" width="84" height="10" rx="5" fill="#e4e0d6"/>
+<rect x="328" y="175" width="46" height="10" rx="5" fill="#2f62d0"/>
+<text x="314" y="202" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#5f6779">F</text>
+<rect x="328" y="193" width="84" height="10" rx="5" fill="#e4e0d6"/>
+<rect x="328" y="193" width="32" height="10" rx="5" fill="#33b6fb"/>
+<path d="M312 214H412" stroke="#e4e0d6" stroke-width="3" stroke-linecap="round"/><g transform="translate(446 70)">
+<path d="M14 0H96Q110 0 110 14V52Q110 66 96 66H34L16 80L20 66H14Q0 66 0 52V14Q0 0 14 0Z" fill="#dfe8fb" stroke="#2f62d0" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M16 22H88M16 36H74M16 50H60" stroke="#2f62d0" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+</g>
+<text x="501" y="178" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9aa1b0" text-anchor="middle" letter-spacing="1">AI CHAT</text>
+</g>
+</svg>

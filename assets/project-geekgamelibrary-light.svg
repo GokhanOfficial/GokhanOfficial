@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="250" viewBox="0 0 580 250" role="img" aria-labelledby="title desc">
+<title id="title">GeekGameLibrary</title>
+<desc id="desc">Steam, Epic, GOG and Amazon libraries merged into one pooled view.</desc>
+<rect width="580" height="250" rx="18" fill="#ffffff"/>
+<rect x="0.75" y="0.75" width="578.5" height="248.5" rx="17.25" fill="none" stroke="#e4e0d6" stroke-width="1.5"/>
+<g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+<rect x="44" y="36" width="112" height="34" rx="9" fill="#f3f1ea" stroke="#e4e0d6" stroke-width="1.5"/>
+<text x="100" y="58" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#5f6779" text-anchor="middle" letter-spacing="1.4">STEAM</text>
+<path d="M156 53C206 53 214 125 262 125" fill="none" stroke="#9aa1b0" stroke-width="1.4" stroke-dasharray="3 5"/>
+<rect x="44" y="82" width="112" height="34" rx="9" fill="#f3f1ea" stroke="#e4e0d6" stroke-width="1.5"/>
+<text x="100" y="104" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#5f6779" text-anchor="middle" letter-spacing="1.4">EPIC</text>
+<path d="M156 99C206 99 214 125 262 125" fill="none" stroke="#9aa1b0" stroke-width="1.4" stroke-dasharray="3 5"/>
+<rect x="44" y="128" width="112" height="34" rx="9" fill="#f3f1ea" stroke="#e4e0d6" stroke-width="1.5"/>
+<text x="100" y="150" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#5f6779" text-anchor="middle" letter-spacing="1.4">GOG</text>
+<path d="M156 145C206 145 214 125 262 125" fill="none" stroke="#9aa1b0" stroke-width="1.4" stroke-dasharray="3 5"/>
+<rect x="44" y="174" width="112" height="34" rx="9" fill="#f3f1ea" stroke="#e4e0d6" stroke-width="1.5"/>
+<text x="100" y="196" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#5f6779" text-anchor="middle" letter-spacing="1.4">AMAZON</text>
+<path d="M156 191C206 191 214 125 262 125" fill="none" stroke="#9aa1b0" stroke-width="1.4" stroke-dasharray="3 5"/>
+<circle cx="270" cy="125" r="9" fill="#ffffff" stroke="#0fb57c" stroke-width="2"/><circle cx="270" cy="125" r="3.4" fill="#0fb57c"/>
+<rect x="300" y="44" width="48" height="70" rx="8" fill="#2f62d0" fill-opacity="0.9"/>
+<path d="M308 100H330" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+<circle cx="340" cy="112" r="6" fill="#0fb57c" stroke="#ffffff" stroke-width="2"/>
+<rect x="358" y="44" width="48" height="70" rx="8" fill="#13235a" fill-opacity="0.5"/>
+<path d="M366 100H388" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+<rect x="416" y="44" width="48" height="70" rx="8" fill="#33b6fb" fill-opacity="0.75"/>
+<path d="M424 100H446" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+<circle cx="456" cy="112" r="6" fill="#2f62d0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="446" cy="112" r="6" fill="#0fb57c" stroke="#ffffff" stroke-width="2"/>
+<rect x="474" y="44" width="48" height="70" rx="8" fill="#dfe8fb" fill-opacity="1"/>
+<path d="M482 100H504" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+<rect x="300" y="130" width="48" height="70" rx="8" fill="#0fb57c" fill-opacity="0.65"/>
+<path d="M308 186H330" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+<rect x="358" y="130" width="48" height="70" rx="8" fill="#2f62d0" fill-opacity="0.45"/>
+<path d="M366 186H388" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+<circle cx="398" cy="198" r="6" fill="#33b6fb" stroke="#ffffff" stroke-width="2"/>
+<rect x="416" y="130" width="48" height="70" rx="8" fill="#33b6fb" fill-opacity="0.5"/>
+<path d="M424 186H446" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+<rect x="474" y="130" width="48" height="70" rx="8" fill="#13235a" fill-opacity="0.8"/>
+<path d="M482 186H504" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+<circle cx="514" cy="198" r="6" fill="#0fb57c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="504" cy="198" r="6" fill="#2f62d0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="494" cy="198" r="6" fill="#13235a" stroke="#ffffff" stroke-width="2"/>
+<text x="415" y="232" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9aa1b0" text-anchor="middle" letter-spacing="1">ONE POOLED LIBRARY</text>
+</g>
+</svg>

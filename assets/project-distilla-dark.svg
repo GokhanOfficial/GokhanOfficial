@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="250" viewBox="0 0 580 250" role="img" aria-labelledby="title desc">
+<title id="title">Distilla</title>
+<desc id="desc">Documents, audio and video distilled into clean Markdown.</desc>
+<rect width="580" height="250" rx="18" fill="#1e2434"/>
+<rect x="0.75" y="0.75" width="578.5" height="248.5" rx="17.25" fill="none" stroke="#2b3245" stroke-width="1.5"/>
+<g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+<path d="M106 74C146 74 226 124 256 124" fill="none" stroke="#6d7689" stroke-width="1.4" stroke-dasharray="3 5"/>
+<path d="M178 92C218 92 226 124 256 124" fill="none" stroke="#6d7689" stroke-width="1.4" stroke-dasharray="3 5"/>
+<path d="M106 176C146 176 226 124 256 124" fill="none" stroke="#6d7689" stroke-width="1.4" stroke-dasharray="3 5"/>
+<path d="M178 190C218 190 226 124 256 124" fill="none" stroke="#6d7689" stroke-width="1.4" stroke-dasharray="3 5"/><g transform="translate(46 34)">
+<path d="M0 8Q0 0 8 0H40L58 18V70Q58 78 50 78H8Q0 78 0 70Z" fill="#1e2434" stroke="#2b3245" stroke-width="1.5"/>
+<path d="M40 0V12Q40 18 46 18H58" fill="none" stroke="#2b3245" stroke-width="1.5"/>
+<rect x="9" y="50" width="40" height="17" rx="5" fill="#6e9df2"/>
+<text x="29" y="62.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#161b29" text-anchor="middle">PDF</text>
+<path d="M10 28H34M10 37H44" stroke="#2b3245" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g transform="translate(118 52)">
+<path d="M0 8Q0 0 8 0H40L58 18V70Q58 78 50 78H8Q0 78 0 70Z" fill="#1e2434" stroke="#2b3245" stroke-width="1.5"/>
+<path d="M40 0V12Q40 18 46 18H58" fill="none" stroke="#2b3245" stroke-width="1.5"/>
+<rect x="9" y="50" width="40" height="17" rx="5" fill="#6e9df2"/>
+<text x="29" y="62.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#161b29" text-anchor="middle">DOCX</text>
+<path d="M10 28H34M10 37H44" stroke="#2b3245" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g transform="translate(46 136)">
+<path d="M0 8Q0 0 8 0H40L58 18V70Q58 78 50 78H8Q0 78 0 70Z" fill="#1e2434" stroke="#2b3245" stroke-width="1.5"/>
+<path d="M40 0V12Q40 18 46 18H58" fill="none" stroke="#2b3245" stroke-width="1.5"/>
+<rect x="9" y="50" width="40" height="17" rx="5" fill="#34e0a1"/>
+<text x="29" y="62.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#161b29" text-anchor="middle">MP3</text>
+<path d="M10 28H34M10 37H44" stroke="#2b3245" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g transform="translate(118 150)">
+<path d="M0 8Q0 0 8 0H40L58 18V70Q58 78 50 78H8Q0 78 0 70Z" fill="#1e2434" stroke="#2b3245" stroke-width="1.5"/>
+<path d="M40 0V12Q40 18 46 18H58" fill="none" stroke="#2b3245" stroke-width="1.5"/>
+<rect x="9" y="50" width="40" height="17" rx="5" fill="#93e2ff"/>
+<text x="29" y="62.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#161b29" text-anchor="middle">MP4</text>
+<path d="M10 28H34M10 37H44" stroke="#2b3245" stroke-width="3" stroke-linecap="round"/>
+</g><g transform="translate(256 62)">
+<path d="M18 0H46M24 0V40L2 98Q-2 112 12 112H52Q66 112 62 98L40 40V0" fill="#1e2434" stroke="#eef1f7" stroke-width="2" stroke-linejoin="round"/>
+<path d="M10 82L54 82L61 100Q63 108 54 108H10Q1 108 3 100Z" fill="#34e0a1" opacity="0.85"/>
+<circle cx="24" cy="94" r="3" fill="#1e2434" opacity="0.8"/><circle cx="38" cy="99" r="2" fill="#1e2434" opacity="0.8"/>
+<path d="M32 122C29 127 29 131 32 133C35 131 35 127 32 122Z" fill="#34e0a1"/>
+</g><g transform="translate(370 34)">
+<rect width="168" height="182" rx="14" fill="#1b2131" stroke="#2b3245" stroke-width="1.5"/>
+<text x="18" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#6e9df2"># notes.md</text>
+<path d="M18 58H140M18 76H124M18 94H146" stroke="#6d7689" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+<text x="18" y="126" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#a3acbf">## summary</text>
+<path d="M18 146H110M18 164H132" stroke="#6d7689" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+<text x="150" y="168" font-family="'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-style="italic" font-size="20" fill="#34e0a1" text-anchor="end">∑</text>
+</g>
+<path d="M332 124H360" stroke="#6e9df2" stroke-width="2" stroke-linecap="round"/>
+<path d="M354 118L361 124L354 130" fill="none" stroke="#6e9df2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
