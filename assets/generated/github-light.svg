@@ -1,70 +1,71 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
 <title id="title">GokhanOfficial on GitHub</title>
-<desc id="desc">228 contributions in the last 26 weeks. Languages by code bytes: Dart 28%, Go 27%, TypeScript 25%, Other 11%, Rust 6%, JavaScript 5%</desc>
+<desc id="desc">158 contributions in the last 26 weeks. Languages by code bytes: Go 60%, TypeScript 27%, Rust 6%, Python 3%, Other 2%, JavaScript 2%</desc>
 <rect width="1200" height="330" rx="22" fill="#ffffff"/>
 <rect x="0.75" y="0.75" width="1198.5" height="328.5" rx="21.25" fill="none" stroke="#e4e0d6" stroke-width="1.5"/>
 <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
 <text x="40" y="54" font-size="16" font-weight="700" fill="#5f6779" letter-spacing="1.6">CONTRIBUTIONS · LAST 26 WEEKS</text>
-<text x="38" y="112" font-size="50" font-weight="750" fill="#1c2333" letter-spacing="-1.5">228</text>
+<text x="38" y="112" font-size="50" font-weight="750" fill="#1c2333" letter-spacing="-1.5">158</text>
 <path d="M40 262.5H680" stroke="#e4e0d6" stroke-width="1"/>
-<path d="M40.0 262.0V260.6Q40.0 256.6 44.0 256.6H54.8Q58.8 256.6 58.8 260.6V262.0Z" fill="#2f62d0"/>
-<path d="M64.8 262.0V252.4Q64.8 248.4 68.8 248.4H79.7Q83.7 248.4 83.7 252.4V262.0Z" fill="#2f62d0"/>
-<path d="M89.7 262.0V262.0Q89.7 260.6 91.1 260.6H107.2Q108.5 260.6 108.5 262.0V262.0Z" fill="#2f62d0"/>
+<path d="M40.0 262.0V248.2Q40.0 244.2 44.0 244.2H54.8Q58.8 244.2 58.8 248.2V262.0Z" fill="#2f62d0"/>
+<path d="M64.8 262.0V262.0Q64.8 260.2 66.6 260.2H81.9Q83.7 260.2 83.7 262.0V262.0Z" fill="#2f62d0"/>
+<rect x="89.7" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
+<text x="89.7" y="286" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9aa1b0">JUL</text>
 <rect x="114.5" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
-<text x="114.5" y="286" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9aa1b0">JUL</text>
 <rect x="139.4" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
 <rect x="164.2" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
 <rect x="189.1" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
+<text x="189.1" y="286" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9aa1b0">AUG</text>
 <rect x="213.9" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
-<text x="213.9" y="286" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9aa1b0">AUG</text>
-<path d="M238.8 262.0V259.2Q238.8 255.2 242.8 255.2H253.6Q257.6 255.2 257.6 259.2V262.0Z" fill="#2f62d0"/>
-<path d="M263.6 262.0V256.5Q263.6 252.5 267.6 252.5H278.5Q282.5 252.5 282.5 256.5V262.0Z" fill="#2f62d0"/>
+<rect x="238.8" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
+<rect x="263.6" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
 <rect x="288.5" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
 <rect x="313.3" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
+<text x="313.3" y="286" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9aa1b0">SEP</text>
 <rect x="338.2" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
-<text x="338.2" y="286" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9aa1b0">SEP</text>
 <rect x="363.0" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
 <rect x="387.8" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
-<path d="M412.7 262.0V138.0Q412.7 134.0 416.7 134.0H427.5Q431.5 134.0 431.5 138.0V262.0Z" fill="#2f62d0"/>
-<text x="422.1" y="126.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#5f6779" text-anchor="middle">94</text>
-<rect x="437.5" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
-<text x="437.5" y="286" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9aa1b0">OCT</text>
-<path d="M462.4 262.0V260.6Q462.4 256.6 466.4 256.6H477.2Q481.2 256.6 481.2 260.6V262.0Z" fill="#2f62d0"/>
-<path d="M487.2 262.0V262.0Q487.2 260.6 488.6 260.6H504.7Q506.1 260.6 506.1 262.0V262.0Z" fill="#2f62d0"/>
-<path d="M512.1 262.0V262.0Q512.1 260.6 513.4 260.6H529.6Q530.9 260.6 530.9 262.0V262.0Z" fill="#2f62d0"/>
+<rect x="412.7" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
+<text x="412.7" y="286" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9aa1b0">OCT</text>
+<path d="M437.5 262.0V262.0Q437.5 260.2 439.3 260.2H454.6Q456.4 260.2 456.4 262.0V262.0Z" fill="#2f62d0"/>
+<rect x="462.4" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
+<path d="M487.2 262.0V262.0Q487.2 260.2 489.0 260.2H504.3Q506.1 260.2 506.1 262.0V262.0Z" fill="#2f62d0"/>
+<rect x="512.1" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
+<text x="512.1" y="286" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9aa1b0">NOV</text>
 <rect x="536.9" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
-<text x="536.9" y="286" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9aa1b0">NOV</text>
 <rect x="561.8" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
-<rect x="586.6" y="260" width="18.8" height="2" rx="1" fill="#e4e0d6"/>
-<path d="M611.5 262.0V237.4Q611.5 233.4 615.5 233.4H626.3Q630.3 233.4 630.3 237.4V262.0Z" fill="#2f62d0"/>
-<path d="M636.3 262.0V225.1Q636.3 221.1 640.3 221.1H651.2Q655.2 221.1 655.2 225.1V262.0Z" fill="#2f62d0"/>
-<path d="M661.2 262.0V197.9Q661.2 193.9 665.2 193.9H676.0Q680.0 193.9 680.0 197.9V262.0Z" fill="#2f62d0"/>
+<path d="M586.6 262.0V228.7Q586.6 224.7 590.6 224.7H601.5Q605.5 224.7 605.5 228.7V262.0Z" fill="#2f62d0"/>
+<path d="M611.5 262.0V212.7Q611.5 208.7 615.5 208.7H626.3Q630.3 208.7 630.3 212.7V262.0Z" fill="#2f62d0"/>
+<path d="M636.3 262.0V138.0Q636.3 134.0 640.3 134.0H651.2Q655.2 134.0 655.2 138.0V262.0Z" fill="#2f62d0"/>
+<text x="636.3" y="286" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9aa1b0">DEC</text>
+<text x="645.7" y="126.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#5f6779" text-anchor="middle">72</text>
+<path d="M661.2 262.0V226.9Q661.2 222.9 665.2 222.9H676.0Q680.0 222.9 680.0 226.9V262.0Z" fill="#2f62d0"/>
 <path d="M732 36V300" stroke="#e4e0d6" stroke-width="1"/>
 <text x="768" y="54" font-size="16" font-weight="700" fill="#5f6779" letter-spacing="1.6">LANGUAGES · OWNED PUBLIC REPOS</text>
-<rect x="768.0" y="85.2" width="103.1" height="17" rx="3" fill="#257de0"/>
-<rect x="873.1" y="85.2" width="21.2" height="17" rx="3" fill="#f47230"/>
-<rect x="896.3" y="85.2" width="93.7" height="17" rx="3" fill="#00b894"/>
-<rect x="991.9" y="85.2" width="17.5" height="17" rx="3" fill="#f2a600"/>
-<rect x="1011.4" y="85.2" width="106.1" height="17" rx="3" fill="#ee7fac"/>
-<rect x="1119.5" y="85.2" width="40.5" height="17" rx="3" fill="#b8bcc6"/>
-<rect x="768.0" y="133.2" width="13" height="13" rx="3" fill="#ee7fac"/>
-<text x="792.0" y="145.2" font-size="17" fill="#1c2333">Dart</text>
-<text x="952.0" y="145.2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16" fill="#5f6779" text-anchor="end">27.8%</text>
-<rect x="964.0" y="133.2" width="13" height="13" rx="3" fill="#257de0"/>
-<text x="988.0" y="145.2" font-size="17" fill="#1c2333">Go</text>
-<text x="1148.0" y="145.2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16" fill="#5f6779" text-anchor="end">27.0%</text>
-<rect x="768.0" y="169.2" width="13" height="13" rx="3" fill="#00b894"/>
-<text x="792.0" y="181.2" font-size="17" fill="#1c2333">TypeScript</text>
-<text x="952.0" y="181.2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16" fill="#5f6779" text-anchor="end">24.5%</text>
-<rect x="964.0" y="169.2" width="13" height="13" rx="3" fill="#f47230"/>
-<text x="988.0" y="181.2" font-size="17" fill="#1c2333">Rust</text>
-<text x="1148.0" y="181.2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16" fill="#5f6779" text-anchor="end">5.5%</text>
+<rect x="768.0" y="85.2" width="228.4" height="17" rx="3" fill="#257de0"/>
+<rect x="998.4" y="85.2" width="24.1" height="17" rx="3" fill="#f47230"/>
+<rect x="1024.5" y="85.2" width="102.1" height="17" rx="3" fill="#00b894"/>
+<rect x="1128.6" y="85.2" width="7.1" height="17" rx="3" fill="#f2a600"/>
+<rect x="1137.6" y="85.2" width="12.9" height="17" rx="3" fill="#ee7fac"/>
+<rect x="1152.5" y="85.2" width="7.5" height="17" rx="3" fill="#b8bcc6"/>
+<rect x="768.0" y="133.2" width="13" height="13" rx="3" fill="#257de0"/>
+<text x="792.0" y="145.2" font-size="17" fill="#1c2333">Go</text>
+<text x="952.0" y="145.2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16" fill="#5f6779" text-anchor="end">59.8%</text>
+<rect x="964.0" y="133.2" width="13" height="13" rx="3" fill="#00b894"/>
+<text x="988.0" y="145.2" font-size="17" fill="#1c2333">TypeScript</text>
+<text x="1148.0" y="145.2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16" fill="#5f6779" text-anchor="end">26.7%</text>
+<rect x="768.0" y="169.2" width="13" height="13" rx="3" fill="#f47230"/>
+<text x="792.0" y="181.2" font-size="17" fill="#1c2333">Rust</text>
+<text x="952.0" y="181.2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16" fill="#5f6779" text-anchor="end">6.3%</text>
+<rect x="964.0" y="169.2" width="13" height="13" rx="3" fill="#ee7fac"/>
+<text x="988.0" y="181.2" font-size="17" fill="#1c2333">Python</text>
+<text x="1148.0" y="181.2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16" fill="#5f6779" text-anchor="end">3.4%</text>
 <rect x="768.0" y="205.2" width="13" height="13" rx="3" fill="#f2a600"/>
 <text x="792.0" y="217.2" font-size="17" fill="#1c2333">JavaScript</text>
-<text x="952.0" y="217.2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16" fill="#5f6779" text-anchor="end">4.6%</text>
+<text x="952.0" y="217.2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16" fill="#5f6779" text-anchor="end">1.9%</text>
 <rect x="964.0" y="205.2" width="13" height="13" rx="3" fill="#b8bcc6"/>
 <text x="988.0" y="217.2" font-size="17" fill="#1c2333">Other</text>
-<text x="1148.0" y="217.2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16" fill="#5f6779" text-anchor="end">10.6%</text>
-<text x="1160" y="306" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9aa1b0" text-anchor="end">UPDATED 2026-12-09</text>
+<text x="1148.0" y="217.2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16" fill="#5f6779" text-anchor="end">2.0%</text>
+<text x="1160" y="306" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9aa1b0" text-anchor="end">UPDATED 2026-12-14</text>
 </g>
 </svg>

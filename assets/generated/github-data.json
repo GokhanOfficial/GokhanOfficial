@@ -1,11 +1,7 @@
 {
   "login": "GokhanOfficial",
-  "updated": "2026-12-09",
+  "updated": "2026-12-14",
   "weeks": [
-    {
-      "start": "2026-06-14",
-      "count": 4
-    },
     {
       "start": "2026-06-21",
       "count": 10
@@ -36,11 +32,11 @@
     },
     {
       "start": "2026-08-09",
-      "count": 5
+      "count": 0
     },
     {
       "start": "2026-08-16",
-      "count": 7
+      "count": 0
     },
     {
       "start": "2026-08-23",
@@ -64,7 +60,7 @@
     },
     {
       "start": "2026-09-27",
-      "count": 94
+      "count": 0
     },
     {
       "start": "2026-10-04",
@@ -72,11 +68,11 @@
     },
     {
       "start": "2026-10-11",
-      "count": 4
+      "count": 1
     },
     {
       "start": "2026-10-18",
-      "count": 1
+      "count": 0
     },
     {
       "start": "2026-10-25",
@@ -104,16 +100,20 @@
     },
     {
       "start": "2026-12-06",
-      "count": 50
+      "count": 72
+    },
+    {
+      "start": "2026-12-13",
+      "count": 22
     }
   ],
   "repos": [
     "BeyinMaketi",
-    "CaloriX",
     "Distilla",
     "DropFile",
     "GeekDomainBot",
     "GeekGameLibrary",
+    "Geekhan-Portfolio",
     "Gokupper",
     "MoodJournal",
     "SivasYemek",
@@ -121,46 +121,44 @@
     "geek-base",
     "geekhan-glance",
     "open-webui-android-app",
+    "stargate-threejs-llm-benchmark",
+    "telegramdrive",
     "youtube-downloader-telegram-bot"
   ],
   "language_bytes": {
-    "Dart": 1817959,
-    "Go": 1766426,
-    "TypeScript": 1604722,
+    "Go": 3443783,
+    "TypeScript": 1539283,
     "Rust": 362997,
-    "PLpgSQL": 308738,
-    "JavaScript": 299282,
     "Python": 194327,
-    "Kotlin": 84843,
-    "Shell": 54220,
+    "JavaScript": 106556,
+    "Kotlin": 55147,
     "Svelte": 44071,
-    "C++": 7094,
-    "C": 754
+    "Shell": 13517
   },
   "shares": [
     {
       "name": "Go",
-      "share": 0.2699
+      "share": 0.5979
     },
     {
       "name": "Rust",
-      "share": 0.0555
+      "share": 0.063
     },
     {
       "name": "TypeScript",
-      "share": 0.2452
+      "share": 0.2673
     },
     {
       "name": "JavaScript",
-      "share": 0.0457
+      "share": 0.0185
     },
     {
-      "name": "Dart",
-      "share": 0.2777
+      "name": "Python",
+      "share": 0.0337
     },
     {
       "name": "Other",
-      "share": 0.106
+      "share": 0.0196
     }
   ]
 }
